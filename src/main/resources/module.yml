@@ -1,0 +1,5 @@
+id: defensor
+name: 'Defensor'
+main: aedifi.defense.DefensorModule
+version: '1.0'
+api-version: 1
